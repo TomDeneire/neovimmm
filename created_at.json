@@ -1,5 +1,121 @@
 [
     {
+        "full_name": "ik0326/blood.nvim",
+        "name": "blood.nvim",
+        "html_url": "https://github.com/ik0326/blood.nvim",
+        "description": "Neovim / LazyVim plugin for the Blood language",
+        "updated_at": "2027-01-02T04:50:04Z",
+        "forks_count": "",
+        "language": "Lua",
+        "stargazers_count": "",
+        "created_at": "2027-01-02T04:49:56Z",
+        "license_name": "MIT License",
+        "stargazers_count_sort": 10765,
+        "forks_count_sort": 10778,
+        "created_at_sort": 0
+    },
+    {
+        "full_name": "luckyalvinyc/vellum.nvim",
+        "name": "vellum.nvim",
+        "html_url": "https://github.com/luckyalvinyc/vellum.nvim",
+        "description": "Code, without the noise. A paper-inspired Neovim colorscheme for people who read more code than they write.",
+        "updated_at": "2027-01-02T04:11:34Z",
+        "forks_count": "",
+        "language": "Lua",
+        "stargazers_count": 1,
+        "created_at": "2027-01-02T04:02:06Z",
+        "license_name": "MIT License",
+        "stargazers_count_sort": 8442,
+        "forks_count_sort": 8536,
+        "created_at_sort": 1
+    },
+    {
+        "full_name": "mqqz/right-to-left.nvim",
+        "name": "right-to-left.nvim",
+        "html_url": "https://github.com/mqqz/right-to-left.nvim",
+        "description": "Arabic, Hebrew, Persian and Urdu displayed correctly in Neovim, in any terminal. RTL and bidi text with joined letters, cursor and mouse.",
+        "updated_at": "2027-01-02T04:06:57Z",
+        "forks_count": "",
+        "language": "Lua",
+        "stargazers_count": "",
+        "created_at": "2027-01-02T03:49:56Z",
+        "license_name": "MIT License",
+        "stargazers_count_sort": 11064,
+        "forks_count_sort": 11071,
+        "created_at_sort": 2
+    },
+    {
+        "full_name": "pngdeity/jdwp-dap",
+        "name": "jdwp-dap",
+        "html_url": "https://github.com/pngdeity/jdwp-dap",
+        "description": "Standalone, zero-dependency Debug Adapter Protocol (DAP) server for JVM/JDWP",
+        "updated_at": "2027-01-02T03:28:27Z",
+        "forks_count": "",
+        "language": "Go",
+        "stargazers_count": "",
+        "created_at": "2027-01-02T03:28:17Z",
+        "license_name": "Apache License 2.0",
+        "stargazers_count_sort": 10788,
+        "forks_count_sort": 10801,
+        "created_at_sort": 3
+    },
+    {
+        "full_name": "iron-key-press/bit-join-cold",
+        "name": "bit-join-cold",
+        "html_url": "https://github.com/iron-key-press/bit-join-cold",
+        "description": "Notes and helper code for profiling benchmark runs.",
+        "updated_at": "2027-01-02T02:46:58Z",
+        "forks_count": "",
+        "language": "Python",
+        "stargazers_count": "",
+        "created_at": "2027-01-02T02:46:43Z",
+        "stargazers_count_sort": 10846,
+        "forks_count_sort": 10859,
+        "created_at_sort": 4
+    },
+    {
+        "full_name": "dasunpubudumal/callisto.nvim",
+        "name": "callisto.nvim",
+        "html_url": "https://github.com/dasunpubudumal/callisto.nvim",
+        "description": "A Neovim plugin to keep TODOs in markdown, and tick them off when you're done.",
+        "updated_at": "2027-01-02T04:18:24Z",
+        "forks_count": "",
+        "language": "Lua",
+        "stargazers_count": "",
+        "created_at": "2027-01-02T02:26:49Z",
+        "stargazers_count_sort": 11055,
+        "forks_count_sort": 11062,
+        "created_at_sort": 5
+    },
+    {
+        "full_name": "gewenbo01-debug/modeguard-x402",
+        "name": "modeguard-x402",
+        "html_url": "https://github.com/gewenbo01-debug/modeguard-x402",
+        "description": "Zero-dependency Vim CVE-2026-160591 modeline keycode RCE, VS Code folderOpen & Git attribute firewall (MOD-01..MOD-10) via CLI, MCP & Base USDC x402",
+        "updated_at": "2027-01-02T01:00:41Z",
+        "forks_count": 1,
+        "language": "JavaScript",
+        "stargazers_count": "",
+        "created_at": "2027-01-02T01:00:32Z",
+        "stargazers_count_sort": 10873,
+        "forks_count_sort": 3892,
+        "created_at_sort": 6
+    },
+    {
+        "full_name": "christian-a-huber/neat-zfs-fast",
+        "name": "neat-zfs-fast",
+        "html_url": "https://github.com/christian-a-huber/neat-zfs-fast",
+        "description": "",
+        "updated_at": "2027-01-01T23:44:27Z",
+        "forks_count": "",
+        "language": "Shell",
+        "stargazers_count": "",
+        "created_at": "2027-01-01T23:44:13Z",
+        "stargazers_count_sort": 10833,
+        "forks_count_sort": 10846,
+        "created_at_sort": 7
+    },
+    {
         "full_name": "arvindanand1123/critique.nvim",
         "name": "critique.nvim",
         "html_url": "https://github.com/arvindanand1123/critique.nvim",
@@ -10,9 +126,24 @@
         "stargazers_count": "",
         "created_at": "2027-01-01T21:33:50Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10779,
-        "forks_count_sort": 10791,
-        "created_at_sort": 0
+        "stargazers_count_sort": 10787,
+        "forks_count_sort": 10800,
+        "created_at_sort": 8
+    },
+    {
+        "full_name": "kay-ki/atthis",
+        "name": "atthis",
+        "html_url": "https://github.com/kay-ki/atthis",
+        "description": "Neutral grey interface, petrol accent, Snazzy-inspired syntax colors. Light and dark. For VS Code, Neovim, Zed, Ghostty, tmux and other terminals.",
+        "updated_at": "2027-01-02T03:42:45Z",
+        "forks_count": "",
+        "language": "Python",
+        "stargazers_count": "",
+        "created_at": "2027-01-01T19:08:51Z",
+        "license_name": "MIT License",
+        "stargazers_count_sort": 10874,
+        "forks_count_sort": 10885,
+        "created_at_sort": 9
     },
     {
         "full_name": "brahimamirzerbout/bloodlang",
@@ -25,9 +156,9 @@
         "stargazers_count": "",
         "created_at": "2027-01-01T12:34:22Z",
         "license_name": "Other",
-        "stargazers_count_sort": 10820,
-        "forks_count_sort": 10832,
-        "created_at_sort": 1
+        "stargazers_count_sort": 10807,
+        "forks_count_sort": 10820,
+        "created_at_sort": 10
     },
     {
         "full_name": "vim4all/vim_config",
@@ -40,9 +171,9 @@
         "stargazers_count": "",
         "created_at": "2027-01-01T11:36:14Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10916,
-        "forks_count_sort": 10926,
-        "created_at_sort": 2
+        "stargazers_count_sort": 10931,
+        "forks_count_sort": 10941,
+        "created_at_sort": 11
     },
     {
         "full_name": "buraksaribas/fovea",
@@ -55,9 +186,9 @@
         "stargazers_count": "",
         "created_at": "2027-01-01T11:07:18Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 11464,
-        "forks_count_sort": 11465,
-        "created_at_sort": 3
+        "stargazers_count_sort": 11475,
+        "forks_count_sort": 11476,
+        "created_at_sort": 12
     },
     {
         "full_name": "arthur-a-holmes/parquet-rowcount",
@@ -69,9 +200,24 @@
         "language": "Python",
         "stargazers_count": "",
         "created_at": "2027-01-01T07:09:34Z",
-        "stargazers_count_sort": 10777,
-        "forks_count_sort": 10789,
-        "created_at_sort": 4
+        "stargazers_count_sort": 10785,
+        "forks_count_sort": 10798,
+        "created_at_sort": 13
+    },
+    {
+        "full_name": "dasunpubudumal/ganymede.nvim",
+        "name": "ganymede.nvim",
+        "html_url": "https://github.com/dasunpubudumal/ganymede.nvim",
+        "description": "A Neovim plugin to preview and change your themes.",
+        "updated_at": "2027-01-02T04:19:26Z",
+        "forks_count": "",
+        "language": "Lua",
+        "stargazers_count": "",
+        "created_at": "2027-01-01T05:54:34Z",
+        "license_name": "MIT License",
+        "stargazers_count_sort": 11054,
+        "forks_count_sort": 11061,
+        "created_at_sort": 14
     },
     {
         "full_name": "efg-technologies/darkboard-themes",
@@ -84,9 +230,23 @@
         "stargazers_count": "",
         "created_at": "2027-01-01T03:30:45Z",
         "license_name": "Other",
-        "stargazers_count_sort": 10852,
-        "forks_count_sort": 10863,
-        "created_at_sort": 5
+        "stargazers_count_sort": 10857,
+        "forks_count_sort": 10869,
+        "created_at_sort": 15
+    },
+    {
+        "full_name": "dasunpubudumal/reddish.nvim",
+        "name": "reddish.nvim",
+        "html_url": "https://github.com/dasunpubudumal/reddish.nvim",
+        "description": "A red-accented theme that matches my aesthetic for 2027.",
+        "updated_at": "2027-01-02T04:20:01Z",
+        "forks_count": "",
+        "language": "Lua",
+        "stargazers_count": "",
+        "created_at": "2027-01-01T03:21:08Z",
+        "stargazers_count_sort": 11056,
+        "forks_count_sort": 11063,
+        "created_at_sort": 16
     },
     {
         "full_name": "apitamr/gitseeker",
@@ -99,9 +259,9 @@
         "stargazers_count": 2,
         "created_at": "2027-01-01T02:51:06Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 6852,
-        "forks_count_sort": 7049,
-        "created_at_sort": 6
+        "stargazers_count_sort": 6853,
+        "forks_count_sort": 7052,
+        "created_at_sort": 17
     },
     {
         "full_name": "connor-s-green/syslog-yaml-ndjson",
@@ -114,8 +274,8 @@
         "stargazers_count": "",
         "created_at": "2027-01-01T01:47:44Z",
         "stargazers_count_sort": 10754,
-        "forks_count_sort": 10766,
-        "created_at_sort": 7
+        "forks_count_sort": 10767,
+        "created_at_sort": 18
     },
     {
         "full_name": "Alessio1210/bloodmux",
@@ -128,9 +288,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-31T23:36:01Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8518,
-        "forks_count_sort": 8610,
-        "created_at_sort": 8
+        "stargazers_count_sort": 8526,
+        "forks_count_sort": 8619,
+        "created_at_sort": 19
     },
     {
         "full_name": "alsi-lawr/media.nvim",
@@ -142,24 +302,24 @@
         "language": "Python",
         "stargazers_count": 1,
         "created_at": "2026-12-31T22:15:18Z",
-        "stargazers_count_sort": 8538,
-        "forks_count_sort": 8630,
-        "created_at_sort": 9
+        "stargazers_count_sort": 8541,
+        "forks_count_sort": 8634,
+        "created_at_sort": 20
     },
     {
         "full_name": "pngdeity/bun-dap",
         "name": "bun-dap",
         "html_url": "https://github.com/pngdeity/bun-dap",
-        "description": "Standalone, zero-dependency Debug Adapter Protocol (DAP) server for Bun",
-        "updated_at": "2026-12-31T17:55:36Z",
+        "description": "Lightweight, zero-dependency Debug Adapter Protocol (DAP) shim for Bun over WebKit/JSC Inspector",
+        "updated_at": "2027-01-02T00:22:43Z",
         "forks_count": "",
         "language": "Go",
         "stargazers_count": "",
         "created_at": "2026-12-31T17:55:13Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 10877,
-        "forks_count_sort": 10888,
-        "created_at_sort": 10
+        "stargazers_count_sort": 10872,
+        "forks_count_sort": 10884,
+        "created_at_sort": 21
     },
     {
         "full_name": "Balr0g404/native-osscode-host",
@@ -172,9 +332,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-31T14:43:50Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 10821,
-        "forks_count_sort": 10833,
-        "created_at_sort": 11
+        "stargazers_count_sort": 10808,
+        "forks_count_sort": 10821,
+        "created_at_sort": 22
     },
     {
         "full_name": "mihkhoi/vimber",
@@ -187,9 +347,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-31T12:17:08Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10898,
-        "forks_count_sort": 10909,
-        "created_at_sort": 12
+        "stargazers_count_sort": 10889,
+        "forks_count_sort": 10900,
+        "created_at_sort": 23
     },
     {
         "full_name": "froogle/amix",
@@ -202,9 +362,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-31T11:18:55Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 10869,
-        "forks_count_sort": 10880,
-        "created_at_sort": 13
+        "stargazers_count_sort": 10864,
+        "forks_count_sort": 10876,
+        "created_at_sort": 24
     },
     {
         "full_name": "kantiai/kanti-tts.nvim",
@@ -217,9 +377,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-31T10:11:24Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 10893,
-        "forks_count_sort": 10904,
-        "created_at_sort": 14
+        "stargazers_count_sort": 10905,
+        "forks_count_sort": 10916,
+        "created_at_sort": 25
     },
     {
         "full_name": "ElDrinko/masthead.nvim",
@@ -232,9 +392,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-31T10:07:56Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8451,
-        "forks_count_sort": 8544,
-        "created_at_sort": 15
+        "stargazers_count_sort": 8453,
+        "forks_count_sort": 8547,
+        "created_at_sort": 26
     },
     {
         "full_name": "prashanthsp6498/workspace.nvim",
@@ -246,9 +406,9 @@
         "language": "Lua",
         "stargazers_count": "",
         "created_at": "2026-12-31T09:37:21Z",
-        "stargazers_count_sort": 10805,
-        "forks_count_sort": 10817,
-        "created_at_sort": 16
+        "stargazers_count_sort": 10814,
+        "forks_count_sort": 10827,
+        "created_at_sort": 27
     },
     {
         "full_name": "LongYinStudio/apibox.nvim",
@@ -261,9 +421,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-31T09:33:20Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8546,
-        "forks_count_sort": 8638,
-        "created_at_sort": 17
+        "stargazers_count_sort": 8550,
+        "forks_count_sort": 8643,
+        "created_at_sort": 28
     },
     {
         "full_name": "DoTruong1/lieu",
@@ -276,9 +436,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-31T08:26:33Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 11463,
-        "forks_count_sort": 11464,
-        "created_at_sort": 18
+        "stargazers_count_sort": 11474,
+        "forks_count_sort": 11475,
+        "created_at_sort": 29
     },
     {
         "full_name": "panda-prime/tooling",
@@ -291,9 +451,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-31T04:01:09Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10753,
-        "forks_count_sort": 10765,
-        "created_at_sort": 19
+        "stargazers_count_sort": 10756,
+        "forks_count_sort": 10769,
+        "created_at_sort": 30
     },
     {
         "full_name": "octoant/ratatouille.nvim",
@@ -307,8 +467,8 @@
         "created_at": "2026-12-31T03:27:48Z",
         "license_name": "MIT License",
         "stargazers_count_sort": 10755,
-        "forks_count_sort": 10767,
-        "created_at_sort": 20
+        "forks_count_sort": 10768,
+        "created_at_sort": 31
     },
     {
         "full_name": "posidoni/magic-completion.nvim",
@@ -321,9 +481,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-31T01:56:11Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8506,
-        "forks_count_sort": 8598,
-        "created_at_sort": 21
+        "stargazers_count_sort": 8518,
+        "forks_count_sort": 8611,
+        "created_at_sort": 32
     },
     {
         "full_name": "eliasvdv/lazyvim-blood",
@@ -336,9 +496,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-31T00:04:00Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10849,
-        "forks_count_sort": 10860,
-        "created_at_sort": 22
+        "stargazers_count_sort": 10832,
+        "forks_count_sort": 10845,
+        "created_at_sort": 33
     },
     {
         "full_name": "Ibrahem-al/loadcap-panel",
@@ -351,9 +511,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-30T23:40:19Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 11048,
-        "forks_count_sort": 11055,
-        "created_at_sort": 23
+        "stargazers_count_sort": 11059,
+        "forks_count_sort": 11066,
+        "created_at_sort": 34
     },
     {
         "full_name": "JGalego/etc.vim",
@@ -366,9 +526,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-30T22:40:13Z",
         "license_name": "Vim License",
-        "stargazers_count_sort": 10811,
-        "forks_count_sort": 10823,
-        "created_at_sort": 24
+        "stargazers_count_sort": 10781,
+        "forks_count_sort": 10794,
+        "created_at_sort": 35
     },
     {
         "full_name": "ElDrinko/vespertine-84",
@@ -382,8 +542,8 @@
         "created_at": "2026-12-30T20:10:17Z",
         "license_name": "MIT License",
         "stargazers_count_sort": 5953,
-        "forks_count_sort": 6241,
-        "created_at_sort": 25
+        "forks_count_sort": 6243,
+        "created_at_sort": 36
     },
     {
         "full_name": "ivfiev/nunya.nvim",
@@ -395,9 +555,9 @@
         "language": "Lua",
         "stargazers_count": 1,
         "created_at": "2026-12-30T19:27:44Z",
-        "stargazers_count_sort": 8461,
-        "forks_count_sort": 8554,
-        "created_at_sort": 26
+        "stargazers_count_sort": 8469,
+        "forks_count_sort": 8563,
+        "created_at_sort": 37
     },
     {
         "full_name": "yukimemi/futae.nvim",
@@ -410,9 +570,9 @@
         "stargazers_count": 2,
         "created_at": "2026-12-30T13:56:08Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 6835,
-        "forks_count_sort": 7034,
-        "created_at_sort": 27
+        "stargazers_count_sort": 6829,
+        "forks_count_sort": 7030,
+        "created_at_sort": 38
     },
     {
         "full_name": "nrawc/greensands.nvim",
@@ -425,9 +585,9 @@
         "stargazers_count": 2,
         "created_at": "2026-12-30T13:07:22Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 6851,
-        "forks_count_sort": 7048,
-        "created_at_sort": 28
+        "stargazers_count_sort": 6848,
+        "forks_count_sort": 7047,
+        "created_at_sort": 39
     },
     {
         "full_name": "kodama-yuki/nenrin.nvim",
@@ -440,9 +600,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-30T12:19:06Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10798,
+        "stargazers_count_sort": 10797,
         "forks_count_sort": 10810,
-        "created_at_sort": 29
+        "created_at_sort": 40
     },
     {
         "full_name": "tommyrharper/vimsy",
@@ -455,9 +615,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-30T12:15:08Z",
         "license_name": "Other",
-        "stargazers_count_sort": 10721,
-        "forks_count_sort": 10733,
-        "created_at_sort": 30
+        "stargazers_count_sort": 10722,
+        "forks_count_sort": 10735,
+        "created_at_sort": 41
     },
     {
         "full_name": "johakoch57/scratchpad",
@@ -469,9 +629,9 @@
         "language": "",
         "stargazers_count": "",
         "created_at": "2026-12-30T12:03:26Z",
-        "stargazers_count_sort": 10722,
-        "forks_count_sort": 10734,
-        "created_at_sort": 31
+        "stargazers_count_sort": 10723,
+        "forks_count_sort": 10736,
+        "created_at_sort": 42
     },
     {
         "full_name": "automatio-co/automatio.nvim",
@@ -484,9 +644,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-30T08:07:23Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8444,
-        "forks_count_sort": 8537,
-        "created_at_sort": 32
+        "stargazers_count_sort": 8446,
+        "forks_count_sort": 8540,
+        "created_at_sort": 43
     },
     {
         "full_name": "flynt-theme/flynt.nvim",
@@ -499,9 +659,9 @@
         "stargazers_count": 2,
         "created_at": "2026-12-30T07:02:15Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 6839,
+        "stargazers_count_sort": 6837,
         "forks_count_sort": 7038,
-        "created_at_sort": 33
+        "created_at_sort": 44
     },
     {
         "full_name": "javier-l-castillo/css-rule-tally",
@@ -513,9 +673,9 @@
         "language": "TypeScript",
         "stargazers_count": "",
         "created_at": "2026-12-30T06:20:16Z",
-        "stargazers_count_sort": 10810,
-        "forks_count_sort": 10822,
-        "created_at_sort": 34
+        "stargazers_count_sort": 10780,
+        "forks_count_sort": 10793,
+        "created_at_sort": 45
     },
     {
         "full_name": "Modolet/xxvim",
@@ -527,9 +687,9 @@
         "language": "Nix",
         "stargazers_count": "",
         "created_at": "2026-12-30T04:26:11Z",
-        "stargazers_count_sort": 10892,
-        "forks_count_sort": 10903,
-        "created_at_sort": 35
+        "stargazers_count_sort": 10904,
+        "forks_count_sort": 10915,
+        "created_at_sort": 46
     },
     {
         "full_name": "sp-night/neovim",
@@ -542,9 +702,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-30T04:17:48Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10860,
-        "forks_count_sort": 10871,
-        "created_at_sort": 36
+        "stargazers_count_sort": 10881,
+        "forks_count_sort": 10892,
+        "created_at_sort": 47
     },
     {
         "full_name": "imroc/ime-select",
@@ -557,9 +717,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-30T03:07:27Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10733,
-        "forks_count_sort": 10745,
-        "created_at_sort": 37
+        "stargazers_count_sort": 10734,
+        "forks_count_sort": 10747,
+        "created_at_sort": 48
     },
     {
         "full_name": "joshroyelliott/two-pavilions",
@@ -572,9 +732,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-30T01:00:05Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10914,
-        "forks_count_sort": 10924,
-        "created_at_sort": 38
+        "stargazers_count_sort": 10929,
+        "forks_count_sort": 10939,
+        "created_at_sort": 49
     },
     {
         "full_name": "HellasDev/bambu",
@@ -587,9 +747,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-29T22:16:15Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10837,
-        "forks_count_sort": 10849,
-        "created_at_sort": 39
+        "stargazers_count_sort": 10844,
+        "forks_count_sort": 10857,
+        "created_at_sort": 50
     },
     {
         "full_name": "irwinarruda/folha-theme",
@@ -602,9 +762,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-29T21:31:33Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 11451,
-        "forks_count_sort": 11452,
-        "created_at_sort": 40
+        "stargazers_count_sort": 11462,
+        "forks_count_sort": 11463,
+        "created_at_sort": 51
     },
     {
         "full_name": "lostcycle/rex-hop.nvim",
@@ -617,24 +777,24 @@
         "stargazers_count": 1,
         "created_at": "2026-12-29T21:02:44Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8459,
-        "forks_count_sort": 8552,
-        "created_at_sort": 41
+        "stargazers_count_sort": 8467,
+        "forks_count_sort": 8561,
+        "created_at_sort": 52
     },
     {
         "full_name": "Lumacodes/obsidianShe",
         "name": "obsidianShe",
         "html_url": "https://github.com/Lumacodes/obsidianShe",
         "description": "Neovim-style Obsidian workspace with local AI (Ollama, LM Studio, OpenRouter, MCP) that evolves its personality from your .md notes, plus an AES-256-GCM encrypted Vault/ that hides filenames on disk. Solarized Osaka Vivid theme, diff-previewed AI edits, Vim splits & Cmd+Drag to Move text anywhere.",
-        "updated_at": "2027-01-01T19:05:52Z",
+        "updated_at": "2027-01-02T00:21:30Z",
         "forks_count": 1,
         "language": "",
-        "stargazers_count": 37,
+        "stargazers_count": 38,
         "created_at": "2026-12-29T19:51:57Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 2052,
-        "forks_count_sort": 2766,
-        "created_at_sort": 42
+        "stargazers_count_sort": 2030,
+        "forks_count_sort": 2760,
+        "created_at_sort": 53
     },
     {
         "full_name": "Andrew-Girgis/stratachisel",
@@ -646,9 +806,9 @@
         "language": "Go",
         "stargazers_count": "",
         "created_at": "2026-12-29T19:42:53Z",
-        "stargazers_count_sort": 10742,
-        "forks_count_sort": 10754,
-        "created_at_sort": 43
+        "stargazers_count_sort": 10743,
+        "forks_count_sort": 10756,
+        "created_at_sort": 54
     },
     {
         "full_name": "bhowland/mode-cheatsheet.nvim",
@@ -661,9 +821,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-29T18:56:43Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8433,
-        "forks_count_sort": 8526,
-        "created_at_sort": 44
+        "stargazers_count_sort": 8434,
+        "forks_count_sort": 8528,
+        "created_at_sort": 55
     },
     {
         "full_name": "P4ll/omp-teach",
@@ -675,9 +835,9 @@
         "language": "Python",
         "stargazers_count": "",
         "created_at": "2026-12-29T15:19:53Z",
-        "stargazers_count_sort": 10794,
-        "forks_count_sort": 10806,
-        "created_at_sort": 45
+        "stargazers_count_sort": 10824,
+        "forks_count_sort": 10837,
+        "created_at_sort": 56
     },
     {
         "full_name": "kis9a/vim-nenga",
@@ -690,9 +850,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-29T13:22:56Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 11043,
-        "forks_count_sort": 11050,
-        "created_at_sort": 46
+        "stargazers_count_sort": 11051,
+        "forks_count_sort": 11058,
+        "created_at_sort": 57
     },
     {
         "full_name": "ikelaiah/nebula-drift",
@@ -705,9 +865,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-29T11:52:39Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8528,
-        "forks_count_sort": 8620,
-        "created_at_sort": 47
+        "stargazers_count_sort": 8522,
+        "forks_count_sort": 8615,
+        "created_at_sort": 58
     },
     {
         "full_name": "sudhamstarun/quickpop",
@@ -720,9 +880,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-29T10:14:20Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10719,
-        "forks_count_sort": 10731,
-        "created_at_sort": 48
+        "stargazers_count_sort": 10720,
+        "forks_count_sort": 10733,
+        "created_at_sort": 59
     },
     {
         "full_name": "kaelallan9/vcf-pcap-dedup",
@@ -734,9 +894,9 @@
         "language": "Python",
         "stargazers_count": "",
         "created_at": "2026-12-29T09:43:10Z",
-        "stargazers_count_sort": 10784,
-        "forks_count_sort": 10796,
-        "created_at_sort": 49
+        "stargazers_count_sort": 10793,
+        "forks_count_sort": 10806,
+        "created_at_sort": 60
     },
     {
         "full_name": "simplast/mdview",
@@ -749,9 +909,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-29T08:28:34Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10812,
-        "forks_count_sort": 10824,
-        "created_at_sort": 50
+        "stargazers_count_sort": 10799,
+        "forks_count_sort": 10812,
+        "created_at_sort": 61
     },
     {
         "full_name": "vulcanshen/javaide.nvim",
@@ -764,9 +924,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-29T07:14:07Z",
         "license_name": "GNU General Public License v3.0",
-        "stargazers_count_sort": 8473,
-        "forks_count_sort": 8566,
-        "created_at_sort": 51
+        "stargazers_count_sort": 8477,
+        "forks_count_sort": 8571,
+        "created_at_sort": 62
     },
     {
         "full_name": "rashedInt32/keel",
@@ -779,9 +939,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-29T05:17:09Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10718,
-        "forks_count_sort": 10730,
-        "created_at_sort": 52
+        "stargazers_count_sort": 10719,
+        "forks_count_sort": 10732,
+        "created_at_sort": 63
     },
     {
         "full_name": "emrearmagan/lens.nvim",
@@ -794,9 +954,9 @@
         "stargazers_count": 2,
         "created_at": "2026-12-29T02:35:41Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 6840,
+        "stargazers_count_sort": 6838,
         "forks_count_sort": 7039,
-        "created_at_sort": 53
+        "created_at_sort": 64
     },
     {
         "full_name": "sophie-r-wood/branch-prune-counts",
@@ -808,9 +968,9 @@
         "language": "Shell",
         "stargazers_count": "",
         "created_at": "2026-12-28T22:24:21Z",
-        "stargazers_count_sort": 10752,
-        "forks_count_sort": 10764,
-        "created_at_sort": 54
+        "stargazers_count_sort": 10753,
+        "forks_count_sort": 10766,
+        "created_at_sort": 65
     },
     {
         "full_name": "andynu/solo.nvim",
@@ -823,9 +983,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-28T20:11:47Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8517,
-        "forks_count_sort": 8609,
-        "created_at_sort": 55
+        "stargazers_count_sort": 8525,
+        "forks_count_sort": 8618,
+        "created_at_sort": 66
     },
     {
         "full_name": "kimusan/blood-theme",
@@ -838,9 +998,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-28T19:55:09Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8529,
-        "forks_count_sort": 8621,
-        "created_at_sort": 56
+        "stargazers_count_sort": 8523,
+        "forks_count_sort": 8616,
+        "created_at_sort": 67
     },
     {
         "full_name": "LinkeTh/zonks-neovim",
@@ -853,9 +1013,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-28T18:34:51Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10802,
-        "forks_count_sort": 10814,
-        "created_at_sort": 57
+        "stargazers_count_sort": 10811,
+        "forks_count_sort": 10824,
+        "created_at_sort": 68
     },
     {
         "full_name": "themespace-app/themespace.nvim",
@@ -868,9 +1028,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-28T17:21:57Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10858,
-        "forks_count_sort": 10869,
-        "created_at_sort": 58
+        "stargazers_count_sort": 10883,
+        "forks_count_sort": 10894,
+        "created_at_sort": 69
     },
     {
         "full_name": "JDTWOR/rutas.nvim",
@@ -883,9 +1043,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-28T17:21:46Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10859,
-        "forks_count_sort": 10870,
-        "created_at_sort": 59
+        "stargazers_count_sort": 10880,
+        "forks_count_sort": 10891,
+        "created_at_sort": 70
     },
     {
         "full_name": "nullsequitur/albedo",
@@ -898,9 +1058,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-28T11:29:23Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10804,
-        "forks_count_sort": 10816,
-        "created_at_sort": 60
+        "stargazers_count_sort": 10813,
+        "forks_count_sort": 10826,
+        "created_at_sort": 71
     },
     {
         "full_name": "floatdrop/rex.nvim",
@@ -915,7 +1075,7 @@
         "license_name": "MIT License",
         "stargazers_count_sort": 3191,
         "forks_count_sort": 3084,
-        "created_at_sort": 61
+        "created_at_sort": 72
     },
     {
         "full_name": "pixel-bit-matrix/midi-api-csv",
@@ -927,9 +1087,9 @@
         "language": "TypeScript",
         "stargazers_count": "",
         "created_at": "2026-12-28T09:03:50Z",
-        "stargazers_count_sort": 10911,
-        "forks_count_sort": 10921,
-        "created_at_sort": 62
+        "stargazers_count_sort": 10926,
+        "forks_count_sort": 10936,
+        "created_at_sort": 73
     },
     {
         "full_name": "d-daemon/vex-motions",
@@ -942,9 +1102,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-28T08:55:31Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10720,
-        "forks_count_sort": 10732,
-        "created_at_sort": 63
+        "stargazers_count_sort": 10721,
+        "forks_count_sort": 10734,
+        "created_at_sort": 74
     },
     {
         "full_name": "jibone/blood-theme",
@@ -957,9 +1117,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-28T08:53:36Z",
         "license_name": "The Unlicense",
-        "stargazers_count_sort": 10732,
-        "forks_count_sort": 10744,
-        "created_at_sort": 64
+        "stargazers_count_sort": 10733,
+        "forks_count_sort": 10746,
+        "created_at_sort": 75
     },
     {
         "full_name": "ethan-cox4/simd-kv",
@@ -971,9 +1131,9 @@
         "language": "",
         "stargazers_count": "",
         "created_at": "2026-12-28T08:29:15Z",
-        "stargazers_count_sort": 10888,
-        "forks_count_sort": 10899,
-        "created_at_sort": 65
+        "stargazers_count_sort": 10900,
+        "forks_count_sort": 10911,
+        "created_at_sort": 76
     },
     {
         "full_name": "mezawebdev/ReviewVim",
@@ -986,9 +1146,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-28T06:49:01Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10809,
-        "forks_count_sort": 10821,
-        "created_at_sort": 66
+        "stargazers_count_sort": 10779,
+        "forks_count_sort": 10792,
+        "created_at_sort": 77
     },
     {
         "full_name": "NitroVim/cliptree.nvim",
@@ -1002,8 +1162,8 @@
         "created_at": "2026-12-28T05:55:41Z",
         "license_name": "MIT License",
         "stargazers_count_sort": 5217,
-        "forks_count_sort": 5616,
-        "created_at_sort": 67
+        "forks_count_sort": 5618,
+        "created_at_sort": 78
     },
     {
         "full_name": "sinead-healy/timer-fwd-audit",
@@ -1015,9 +1175,9 @@
         "language": "Shell",
         "stargazers_count": "",
         "created_at": "2026-12-28T05:41:06Z",
-        "stargazers_count_sort": 10813,
-        "forks_count_sort": 10825,
-        "created_at_sort": 68
+        "stargazers_count_sort": 10800,
+        "forks_count_sort": 10813,
+        "created_at_sort": 79
     },
     {
         "full_name": "simoncao2000/vimonkey",
@@ -1030,9 +1190,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-28T04:46:28Z",
         "license_name": "GNU General Public License v3.0",
-        "stargazers_count_sort": 8486,
-        "forks_count_sort": 8579,
-        "created_at_sort": 69
+        "stargazers_count_sort": 8482,
+        "forks_count_sort": 8576,
+        "created_at_sort": 80
     },
     {
         "full_name": "dsoftwareinc/gh-actions-manager.nvim",
@@ -1045,9 +1205,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-28T01:33:47Z",
         "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
-        "stargazers_count_sort": 8487,
-        "forks_count_sort": 8580,
-        "created_at_sort": 70
+        "stargazers_count_sort": 8483,
+        "forks_count_sort": 8577,
+        "created_at_sort": 81
     },
     {
         "full_name": "breeze-log-builder/lock-rsync-snap",
@@ -1059,9 +1219,9 @@
         "language": "Shell",
         "stargazers_count": "",
         "created_at": "2026-12-28T00:51:34Z",
-        "stargazers_count_sort": 10913,
-        "forks_count_sort": 10923,
-        "created_at_sort": 71
+        "stargazers_count_sort": 10928,
+        "forks_count_sort": 10938,
+        "created_at_sort": 82
     },
     {
         "full_name": "barewalker/fzfkasten.nvim",
@@ -1074,9 +1234,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-27T23:25:41Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8548,
-        "forks_count_sort": 8640,
-        "created_at_sort": 72
+        "stargazers_count_sort": 8543,
+        "forks_count_sort": 8636,
+        "created_at_sort": 83
     },
     {
         "full_name": "piotr-yuxuan/tree-sitter-dbt-pragmatic",
@@ -1089,9 +1249,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-27T22:50:53Z",
         "license_name": "European Union Public License 1.2",
-        "stargazers_count_sort": 10824,
-        "forks_count_sort": 10836,
-        "created_at_sort": 73
+        "stargazers_count_sort": 10836,
+        "forks_count_sort": 10849,
+        "created_at_sort": 84
     },
     {
         "full_name": "Sou1lah/portable-env",
@@ -1105,8 +1265,8 @@
         "created_at": "2026-12-27T20:42:42Z",
         "license_name": "MIT License",
         "stargazers_count_sort": 8493,
-        "forks_count_sort": 3814,
-        "created_at_sort": 74
+        "forks_count_sort": 3815,
+        "created_at_sort": 85
     },
     {
         "full_name": "orls0xF/blood-theme",
@@ -1120,23 +1280,23 @@
         "created_at": "2026-12-27T16:52:42Z",
         "license_name": "Other",
         "stargazers_count_sort": 3810,
-        "forks_count_sort": 4628,
-        "created_at_sort": 75
+        "forks_count_sort": 4630,
+        "created_at_sort": 86
     },
     {
         "full_name": "funmary-app/layia",
         "name": "layia",
         "html_url": "https://github.com/funmary-app/layia",
         "description": "Layout Annotation for Yards, Interiors and Areas: a plain-text format for building guide maps",
-        "updated_at": "2026-12-30T15:59:57Z",
+        "updated_at": "2027-01-02T03:37:53Z",
         "forks_count": "",
         "language": "MoonBit",
-        "stargazers_count": "",
+        "stargazers_count": 1,
         "created_at": "2026-12-27T16:37:34Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 11051,
-        "forks_count_sort": 11058,
-        "created_at_sort": 76
+        "stargazers_count_sort": 8710,
+        "forks_count_sort": 8798,
+        "created_at_sort": 87
     },
     {
         "full_name": "PabloSensei/arro-jls",
@@ -1149,9 +1309,9 @@
         "stargazers_count": 2,
         "created_at": "2026-12-27T15:51:13Z",
         "license_name": "GNU General Public License v3.0",
-        "stargazers_count_sort": 6831,
-        "forks_count_sort": 7030,
-        "created_at_sort": 77
+        "stargazers_count_sort": 6839,
+        "forks_count_sort": 7040,
+        "created_at_sort": 88
     },
     {
         "full_name": "lisboaigor/tscope",
@@ -1164,9 +1324,9 @@
         "stargazers_count": 3,
         "created_at": "2026-12-27T15:47:50Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 5845,
+        "stargazers_count_sort": 5843,
         "forks_count_sort": 6146,
-        "created_at_sort": 78
+        "created_at_sort": 89
     },
     {
         "full_name": "Asep5K/nvim",
@@ -1178,9 +1338,9 @@
         "language": "Nix",
         "stargazers_count": "",
         "created_at": "2026-12-27T15:22:35Z",
-        "stargazers_count_sort": 10870,
-        "forks_count_sort": 10881,
-        "created_at_sort": 79
+        "stargazers_count_sort": 10865,
+        "forks_count_sort": 10877,
+        "created_at_sort": 90
     },
     {
         "full_name": "zhongyangchuwu/Zotero-LSP",
@@ -1192,9 +1352,9 @@
         "language": "Rust",
         "stargazers_count": "",
         "created_at": "2026-12-27T14:29:38Z",
-        "stargazers_count_sort": 10840,
-        "forks_count_sort": 10852,
-        "created_at_sort": 80
+        "stargazers_count_sort": 10848,
+        "forks_count_sort": 10861,
+        "created_at_sort": 91
     },
     {
         "full_name": "jvpgjava/GrandoJ-TUI",
@@ -1207,9 +1367,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-27T13:59:01Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 10924,
+        "stargazers_count_sort": 10923,
         "forks_count_sort": 10934,
-        "created_at_sort": 81
+        "created_at_sort": 92
     },
     {
         "full_name": "axsaucedo/rustvim",
@@ -1222,9 +1382,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-27T09:49:39Z",
         "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 10903,
-        "forks_count_sort": 10914,
-        "created_at_sort": 82
+        "stargazers_count_sort": 10910,
+        "forks_count_sort": 10921,
+        "created_at_sort": 93
     },
     {
         "full_name": "abhaymettu/draftsync",
@@ -1237,9 +1397,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-27T09:00:16Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10724,
-        "forks_count_sort": 10736,
-        "created_at_sort": 83
+        "stargazers_count_sort": 10725,
+        "forks_count_sort": 10738,
+        "created_at_sort": 94
     },
     {
         "full_name": "ethze/spectate.nvim",
@@ -1252,9 +1412,9 @@
         "stargazers_count": 1,
         "created_at": "2026-12-27T07:52:25Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 8432,
-        "forks_count_sort": 8525,
-        "created_at_sort": 84
+        "stargazers_count_sort": 8433,
+        "forks_count_sort": 8527,
+        "created_at_sort": 95
     },
     {
         "full_name": "hitechcloudvn/hitechcloud-neovim",
@@ -1267,9 +1427,9 @@
         "stargazers_count": "",
         "created_at": "2026-12-27T06:40:14Z",
         "license_name": "MIT License",
-        "stargazers_count_sort": 10922,
+        "stargazers_count_sort": 10921,
         "forks_count_sort": 10932,
-        "created_at_sort": 85
+        "created_at_sort": 96
     },
     {
         "full_name": "milowijaya46/milowijaya46",
@@ -1281,9 +1441,9 @@
         "language": "",
         "stargazers_count": "",
         "created_at": "2026-12-27T03:25:19Z",
-        "stargazers_count_sort": 10857,
-        "forks_count_sort": 10868,
-        "created_at_sort": 86
+        "stargazers_count_sort": 10879,
+        "forks_count_sort": 10890,
+        "created_at_sort": 97
     },
     {
         "full_name": "velvet-mesh6/velvet-mesh6",
@@ -1295,9 +1455,9 @@
         "language": "",
         "stargazers_count": "",
         "created_at": "2026-12-27T03:03:53Z",
-        "stargazers_count_sort": 10736,
-        "forks_count_sort": 10748,
-        "created_at_sort": 87
+        "stargazers_count_sort": 10737,
+        "forks_count_sort": 10750,
+        "created_at_sort": 98
     },
     {
         "full_name": "saltycorehq-arch/saltycorehq-arch",
@@ -1309,170 +1469,8 @@
         "language": "",
         "stargazers_count": "",
         "created_at": "2026-12-27T03:01:49Z",
-        "stargazers_count_sort": 10876,
-        "forks_count_sort": 10887,
-        "created_at_sort": 88
-    },
-    {
-        "full_name": "flux-ts-shed/cert-bar-check",
-        "name": "cert-bar-check",
-        "html_url": "https://github.com/flux-ts-shed/cert-bar-check",
-        "description": "",
-        "updated_at": "2026-12-27T01:38:46Z",
-        "forks_count": "",
-        "language": "Shell",
-        "stargazers_count": "",
-        "created_at": "2026-12-27T01:38:32Z",
-        "stargazers_count_sort": 10748,
-        "forks_count_sort": 10760,
-        "created_at_sort": 89
-    },
-    {
-        "full_name": "iRavenIO/skein-editor",
-        "name": "skein-editor",
-        "html_url": "https://github.com/iRavenIO/skein-editor",
-        "description": "Editor help for the .skein files of Skein: colours, completion and problems in VS Code, Vim, Neovim and JetBrains, with a language server.",
-        "updated_at": "2026-12-27T14:52:42Z",
-        "forks_count": "",
-        "language": "Python",
-        "stargazers_count": "",
-        "created_at": "2026-12-27T01:07:46Z",
-        "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 10803,
-        "forks_count_sort": 10815,
-        "created_at_sort": 90
-    },
-    {
-        "full_name": "jas0xf/typora.nvim",
-        "name": "typora.nvim",
-        "html_url": "https://github.com/jas0xf/typora.nvim",
-        "description": "Real Typora typography, CSS themes, and centered writing \u2014 native inside Neovim.",
-        "updated_at": "2026-12-29T08:59:49Z",
-        "forks_count": "",
-        "language": "Lua",
-        "stargazers_count": 2,
-        "created_at": "2026-12-27T00:41:06Z",
-        "license_name": "MIT License",
-        "stargazers_count_sort": 6857,
-        "forks_count_sort": 7054,
-        "created_at_sort": 91
-    },
-    {
-        "full_name": "jordandelbar/paned",
-        "name": "paned",
-        "html_url": "https://github.com/jordandelbar/paned",
-        "description": "Zed's editor in your terminal, built for reviewing coding agents",
-        "updated_at": "2027-01-01T22:36:04Z",
-        "forks_count": "",
-        "language": "Rust",
-        "stargazers_count": "",
-        "created_at": "2026-12-27T00:24:47Z",
-        "license_name": "GNU General Public License v3.0",
-        "stargazers_count_sort": 10831,
-        "forks_count_sort": 10843,
-        "created_at_sort": 92
-    },
-    {
-        "full_name": "ashiul9/pcap-ofx-metrics",
-        "name": "pcap-ofx-metrics",
-        "html_url": "https://github.com/ashiul9/pcap-ofx-metrics",
-        "description": "Parses git diff streams of captured OFX transaction payloads line by line and exports added amount counters for",
-        "updated_at": "2026-12-26T21:42:47Z",
-        "forks_count": "",
-        "language": "Python",
-        "stargazers_count": "",
-        "created_at": "2026-12-26T21:42:33Z",
-        "stargazers_count_sort": 10897,
-        "forks_count_sort": 10908,
-        "created_at_sort": 93
-    },
-    {
-        "full_name": "nekomata-engine/nekomata.nvim",
-        "name": "nekomata.nvim",
-        "html_url": "https://github.com/nekomata-engine/nekomata.nvim",
-        "description": "Neovim plug-in for the Nekomata game engine",
-        "updated_at": "2026-12-28T16:18:49Z",
-        "forks_count": "",
-        "language": "Lua",
-        "stargazers_count": 1,
-        "created_at": "2026-12-26T21:08:53Z",
-        "license_name": "Apache License 2.0",
-        "stargazers_count_sort": 8460,
-        "forks_count_sort": 8553,
-        "created_at_sort": 94
-    },
-    {
-        "full_name": "yujiqo/bloknot.nvim",
-        "name": "bloknot.nvim",
-        "html_url": "https://github.com/yujiqo/bloknot.nvim",
-        "description": "plug and play note taking solution for vim enjoyers, who wants complete and free note taking experience to actually get the benifits of note taking.",
-        "updated_at": "2026-12-31T12:17:14Z",
-        "forks_count": "",
-        "language": "Lua",
-        "stargazers_count": 1,
-        "created_at": "2026-12-26T19:08:44Z",
-        "license_name": "MIT License",
-        "stargazers_count_sort": 8515,
-        "forks_count_sort": 8607,
-        "created_at_sort": 95
-    },
-    {
-        "full_name": "CRY-TeX/advanced-new-file.nvim",
-        "name": "advanced-new-file.nvim",
-        "html_url": "https://github.com/CRY-TeX/advanced-new-file.nvim",
-        "description": "Minimal Neovim plugin inspired by VS Code's Advanced New File. Fuzzy-find directories with Telescope and create files or nested folders directly from a prompt. Customizable keymap & exclusions.",
-        "updated_at": "2026-12-28T16:18:42Z",
-        "forks_count": "",
-        "language": "Lua",
-        "stargazers_count": 1,
-        "created_at": "2026-12-26T17:57:17Z",
-        "license_name": "MIT License",
-        "stargazers_count_sort": 8470,
-        "forks_count_sort": 8563,
-        "created_at_sort": 96
-    },
-    {
-        "full_name": "vortex-declan/docker-stacks",
-        "name": "docker-stacks",
-        "html_url": "https://github.com/vortex-declan/docker-stacks",
-        "description": "Local docker compose files for dev services",
-        "updated_at": "2026-12-26T16:25:20Z",
-        "forks_count": "",
-        "language": "",
-        "stargazers_count": "",
-        "created_at": "2026-12-26T16:25:16Z",
-        "stargazers_count_sort": 10799,
-        "forks_count_sort": 10811,
-        "created_at_sort": 97
-    },
-    {
-        "full_name": "ksysoev/mermaid-text.lua",
-        "name": "mermaid-text.lua",
-        "html_url": "https://github.com/ksysoev/mermaid-text.lua",
-        "description": "Draw Mermaid diagrams as text, in pure Lua: the source of a diagram in, lines of box-drawing characters out.",
-        "updated_at": "2026-12-29T14:54:41Z",
-        "forks_count": "",
-        "language": "Lua",
-        "stargazers_count": "",
-        "created_at": "2026-12-26T15:36:25Z",
-        "license_name": "MIT License",
-        "stargazers_count_sort": 10908,
-        "forks_count_sort": 10919,
-        "created_at_sort": 98
-    },
-    {
-        "full_name": "mthnglac/shoulderpeek.nvim",
-        "name": "shoulderpeek.nvim",
-        "html_url": "https://github.com/mthnglac/shoulderpeek.nvim",
-        "description": "Peek at definitions, references, callers and tests in one floating window, without losing your place in Neovim.",
-        "updated_at": "2026-12-28T16:19:13Z",
-        "forks_count": "",
-        "language": "Lua",
-        "stargazers_count": 1,
-        "created_at": "2026-12-26T14:20:53Z",
-        "license_name": "MIT License",
-        "stargazers_count_sort": 8491,
-        "forks_count_sort": 8584,
+        "stargazers_count_sort": 10871,
+        "forks_count_sort": 10883,
         "created_at_sort": 99
     }
 ]
